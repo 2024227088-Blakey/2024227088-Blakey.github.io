@@ -1,0 +1,197 @@
+<html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portfolio | Achievements</title>
+  <link rel="icon" type="image/png" href="Arcade.png">
+
+
+<!-- color/css -->
+
+
+  <style>
+    :root {
+      --seafoam: #a8d5c2;
+      --cherry: #8f2338;
+      --almond: #f1e4d1;
+      --dark: #292322;
+      --white: #fffdf9;
+      --muted: #625957;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--almond);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--cherry);
+      color: var(--white);
+      padding: 22px 7%;
+      border-bottom: 5px solid var(--seafoam);
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    header p {
+      margin: 4px 0;
+    }
+
+    .accent {
+      color: var(--seafoam);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: var(--seafoam);
+      color: var(--dark);
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 24px;
+      border-radius: 12px;
+      margin: 18px 0;
+      box-shadow: 0 4px 16px #39251c18;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    h2,
+    h3 {
+      color: var(--cherry);
+    }
+
+    .clock {
+      color: var(--seafoam);
+      font-size: 0.95rem;
+    }
+
+    .award {
+      border-top: 5px solid var(--seafoam);
+    }
+
+    .award p {
+      margin: 8px 0;
+    }
+
+    footer {
+      text-align: center;
+      background: var(--cherry);
+      color: var(--white);
+      padding: 18px;
+      margin-top: 35px;
+      border-top: 4px solid var(--seafoam);
+    }
+  </style>
+</head>
+
+
+<!-- content -->
+
+
+<body>
+  <header>
+    <h1>Matthius Jitai Peter Anak Kethy <span class="accent">| Achievements</span></h1>
+    <p class="clock" id="clock" aria-live="polite"></p>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="academics.html">Academics</a>
+      <a href="galleries.html">Galleries</a>
+      <a href="experiences.html">Experiences</a>
+      <a class="active" href="achievements.html" aria-current="page">Achievements</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Achievements I'm Proud Of</h2>
+      <p>
+        Here are a few achievements I'm proud to share with everyone.
+      </p>
+    </section>
+
+    <section class="grid" aria-label="My achievements">
+      <article class="card award">
+        <h3>Academic Achievement</h3>
+        <p><strong>Year:</strong> 2023</p>
+        <p>Certificate of Participation in Accountancy Quiz</p>
+      </article>
+
+      <article class="card award">
+        <h3>Teamwork Award</h3>
+        <p><strong>Year:</strong> 2023</p>
+        <p>Certificate for participating in the Student Leadership Program</p>
+      </article>
+
+      <article class="card award">
+        <h3>School Award</h3>
+        <p><strong>Year:</strong> 2023</p>
+        <p>Certificate of Participation in the Malaysia Day Choir</p>
+      </article>
+    </section>
+  </main>
+
+
+<!-- clarification -->
+
+
+  <footer>
+    © Muhammad Idzairy Bin Berdy. The website is developed to fulfill the
+    requirement of IMD318. 2026
+  </footer>
+
+
+<!-- time and date/javascript -->
+
+
+  <script>
+    function updateClock() {
+      document.getElementById("clock").textContent =
+        new Date().toLocaleString(undefined, {
+          dateStyle: "full",
+          timeStyle: "medium"
+        });
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+</body>
+</html>

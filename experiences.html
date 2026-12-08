@@ -1,0 +1,259 @@
+<html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portfolio | Experiences</title>
+  <link rel="icon" type="image/png" href="Arcade.png">
+
+
+<!-- color/css -->
+
+
+  <style>
+    :root {
+      --seafoam: #a8d5c2;
+      --cherry: #8f2338;
+      --almond: #f1e4d1;
+      --dark: #292322;
+      --white: #fffdf9;
+      --muted: #625957;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--almond);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      padding: 22px 7%;
+      color: var(--white);
+      background: var(--cherry);
+      border-bottom: 5px solid var(--seafoam);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+    }
+
+    .accent {
+      color: var(--seafoam);
+    }
+
+    .clock {
+      margin: 6px 0 0;
+      color: var(--seafoam);
+      font-size: 0.95rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 15px;
+    }
+
+    nav a {
+      padding: 8px 12px;
+      border-radius: 6px;
+      color: var(--white);
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: var(--seafoam);
+      color: var(--dark);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 32px auto;
+      padding: 0 20px;
+    }
+
+    .intro {
+      padding: 30px;
+      border-left: 6px solid var(--seafoam);
+      border-radius: 16px;
+      color: var(--white);
+      background: var(--cherry);
+      box-shadow: 0 6px 20px #39251c20;
+    }
+
+    .intro h2 {
+      margin: 0 0 8px;
+      color: var(--white);
+    }
+
+    .intro p {
+      margin: 0;
+    }
+
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 16px;
+      margin-top: 24px;
+      padding-left: 30px;
+    }
+
+    .timeline::before {
+      position: absolute;
+      top: 10px;
+      bottom: 10px;
+      left: 8px;
+      width: 3px;
+      background: var(--cherry);
+      content: "";
+    }
+
+    .experience-card {
+      position: relative;
+      padding: 20px 22px;
+      border-radius: 12px;
+      background: var(--white);
+      box-shadow: 0 4px 16px #39251c18;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .experience-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px #39251c20;
+    }
+
+    .experience-card::before {
+      position: absolute;
+      top: 25px;
+      left: -29px;
+      width: 13px;
+      height: 13px;
+      border: 3px solid var(--almond);
+      border-radius: 50%;
+      background: var(--seafoam);
+      content: "";
+    }
+
+    .experience-card h3 {
+      margin: 0 0 6px;
+      color: var(--cherry);
+    }
+
+    .year {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      background: var(--seafoam);
+      color: var(--dark);
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    .experience-card p {
+      margin: 0;
+    }
+
+    footer {
+      margin-top: 35px;
+      padding: 18px;
+      border-top: 4px solid var(--seafoam);
+      background: var(--cherry);
+      color: var(--white);
+      text-align: center;
+    }
+  </style>
+</head>
+
+
+<!-- content -->
+
+
+<body>
+  <header>
+    <h1>Matthius Jitai Peter Anak Kethy <span class="accent">| Experiences</span></h1>
+    <p class="clock" id="clock" aria-live="polite"></p>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="academics.html">Academics</a>
+      <a href="galleries.html">Galleries</a>
+      <a class="active" href="experiences.html" aria-current="page">Experiences</a>
+      <a href="achievements.html">Achievements</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Experiences &amp; Activities</h2>
+      <p>
+        These experiences have helped me learn new skills, take on
+        responsibilities, and work with other people.
+      </p>
+    </section>
+
+    <section class="timeline" aria-label="My experiences">
+      <article class="experience-card">
+        <h3>Outreach Program</h3>
+        <span class="year">2026</span>
+        <p>
+          Completed an outreach program with my classmates at a kindergarten
+          for the IMD317 subject.
+        </p>
+      </article>
+
+      <article class="experience-card">
+        <h3>Restaurant Work</h3>
+        <span class="year">2024</span>
+        <p>
+          Worked at my aunt's restaurant for a few months after finishing high school to gain new experience in work.
+        </p>
+      </article>
+
+      <article class="experience-card">
+        <h3>Gardening Work</h3>
+        <span class="year">2024</span>
+        <p>
+          Helped with work in my family garden for a few months after finishing
+          high school.
+        </p>
+      </article>
+    </section>
+  </main>
+
+
+<!-- clarification -->
+
+
+  <footer>
+    © Muhammad Idzairy Bin Berdy. The website is developed to fulfill the
+    requirement of IMD318. 2026
+  </footer>
+
+  <script>
+    function updateClock() {
+      document.getElementById("clock").textContent =
+        new Date().toLocaleString(undefined, {
+          dateStyle: "full",
+          timeStyle: "medium"
+        });
+    }
+
+
+<!-- time and date/javascript -->
+
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+</body>
+</html>

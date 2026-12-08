@@ -1,0 +1,258 @@
+<html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portfolio | Galleries</title>
+  <link rel="icon" type="image/png" href="Arcade.png">
+
+
+<!-- color/css -->
+
+
+  <style>
+    :root {
+      --seafoam: #a8d5c2;
+      --cherry: #8f2338;
+      --almond: #f1e4d1;
+      --dark: #292322;
+      --white: #fffdf9;
+      --muted: #625957;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--almond);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--cherry);
+      color: var(--white);
+      padding: 22px 7%;
+      border-bottom: 5px solid var(--seafoam);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+    }
+
+    header p {
+      margin: 6px 0 0;
+    }
+
+    .accent {
+      color: var(--seafoam);
+    }
+
+    .clock {
+      color: var(--seafoam);
+      font-size: 0.95rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: var(--seafoam);
+      color: var(--dark);
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 32px auto;
+      padding: 0 20px;
+    }
+
+    .intro {
+      padding: clamp(26px, 5vw, 48px);
+      border-left: 6px solid var(--seafoam);
+      border-radius: 18px;
+      background: var(--cherry);
+      color: var(--white);
+      box-shadow: 0 8px 24px #39251c20;
+    }
+
+    .intro h2 {
+      margin: 0 0 8px;
+      color: var(--white);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+    }
+
+    .intro p {
+      max-width: 600px;
+      margin: 0;
+    }
+
+    .gallery-section {
+      margin-top: 28px;
+      padding: 24px;
+      border-radius: 16px;
+      background: var(--white);
+      box-shadow: 0 4px 16px #39251c18;
+    }
+
+    .section-heading {
+      margin-bottom: 18px;
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      color: var(--cherry);
+    }
+
+    .section-heading p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .gallery figure {
+      overflow: hidden;
+      margin: 0;
+      border-radius: 13px;
+      background: var(--almond);
+      box-shadow: 0 3px 12px #39251c12;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .gallery figure:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 18px #39251c20;
+    }
+
+    .gallery img {
+      display: block;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background: var(--seafoam);
+    }
+
+    figcaption {
+      padding: 10px 12px;
+      color: var(--cherry);
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 35px;
+      padding: 18px;
+      border-top: 4px solid var(--seafoam);
+      background: var(--cherry);
+      color: var(--white);
+      text-align: center;
+    }
+  </style>
+</head>
+
+
+<!-- content -->
+
+
+<body>
+  <header>
+    <h1>Matthius Jitai Peter Anak Kethy <span class="accent">| Galleries</span></h1>
+    <p class="clock" id="clock" aria-live="polite"></p>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="academics.html">Academics</a>
+      <a class="active" href="galleries.html" aria-current="page">Galleries</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="achievements.html">Achievements</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Galleries About Me</h2>
+      <p>
+        This is my photo gallery featuring a few of my best photo that I would like to share.
+      </p>
+    </section>
+
+    <section class="gallery-section" aria-labelledby="photos-heading">
+      <div class="section-heading">
+        <h2 id="photos-heading">My Photo Gallery</h2>
+        <p>A collection of moments that are special to me.</p>
+      </div>
+
+      <div class="gallery">
+        <figure>
+          <img src="Matthius2.jpg" alt="A favorite school memory">
+          <figcaption>A Favorite School Memory</figcaption>
+        </figure>
+
+        <figure>
+          <img src="Matthius5.jpg" alt="An internship memory">
+          <figcaption>An Internship Memory</figcaption>
+        </figure>
+
+        <figure>
+          <img src="Matthius6.jpg" alt="A kindergarten memory">
+          <figcaption>A Kindergarten Memory</figcaption>
+        </figure>
+
+        <figure>
+          <img src="Matthius3.jpg" alt="A photo related to my hobby">
+          <figcaption>My Hobby</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+
+<!-- clarification -->
+
+
+  <footer>
+    © Muhammad Idzairy Bin Berdy. The website is developed to fulfill the
+    requirement of IMD318. 2026
+  </footer>
+
+  <script>
+    function updateClock() {
+      document.getElementById("clock").textContent =
+        new Date().toLocaleString(undefined, {
+          dateStyle: "full",
+          timeStyle: "medium"
+        });
+    }
+
+
+<!-- time and date/javascript -->
+
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+</body>
+</html>

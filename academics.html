@@ -1,0 +1,278 @@
+<html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portfolio | Academics</title>
+  <link rel="icon" type="image/png" href="Arcade.png">
+
+
+<!-- color/css -->
+
+
+  <style>
+    :root {
+      --seafoam: #a8d5c2;
+      --cherry: #8f2338;
+      --almond: #f1e4d1;
+      --dark: #292322;
+      --white: #fffdf9;
+      --muted: #625957;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--almond);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--cherry);
+      color: var(--white);
+      padding: 22px 7%;
+      border-bottom: 5px solid var(--seafoam);
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    header p {
+      margin: 4px 0;
+    }
+
+    .accent {
+      color: var(--seafoam);
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      transition: background 0.2s, color 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      background: var(--seafoam);
+      color: var(--dark);
+    }
+
+    main {
+      max-width: 1050px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 24px;
+      border-radius: 12px;
+      margin: 18px 0;
+      box-shadow: 0 4px 16px #39251c18;
+    }
+
+    h2,
+    h3 {
+      color: var(--cherry);
+    }
+
+    .clock {
+      color: var(--seafoam);
+      font-size: 0.95rem;
+    }
+
+    .school-grid,
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .school-card {
+      background: var(--white);
+      padding: 18px;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px #39251c18;
+    }
+
+    .school-card h3 {
+      margin-top: 0;
+    }
+
+    .school-image {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 9px;
+      margin-bottom: 10px;
+      background: var(--seafoam);
+    }
+
+    /* Smaller bubble items for subjects and learning goals */
+    .bubble-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      padding: 0;
+      margin: 12px 0 0;
+      list-style: none;
+    }
+
+    .bubble-list li {
+      background: var(--seafoam);
+      color: var(--dark);
+      border-radius: 20px;
+      padding: 6px 11px;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+
+    footer {
+      text-align: center;
+      background: var(--cherry);
+      color: var(--white);
+      padding: 18px;
+      margin-top: 35px;
+      border-top: 4px solid var(--seafoam);
+    }
+
+    @media (max-width: 500px) {
+      header {
+        padding: 20px;
+      }
+
+      .card {
+        padding: 18px;
+      }
+
+      .school-image {
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+
+
+<!-- content -->
+
+
+<body>
+  <header>
+    <h1>Matthius Jitai Peter Anak Kethy <span class="accent">| Academics</span></h1>
+    <p class="clock" id="clock"></p>
+
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="academics.html" aria-current="page">Academics</a>
+      <a href="galleries.html">Galleries</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="achievements.html">Achievements</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>My Academic Journey</h2>
+      <p>
+        As a student, I'm eager to learn new things. This page shares a little
+        about my education journey, favorite subjects, and learning goals.
+      </p>
+    </section>
+
+    <section class="school-grid" aria-label="Schools I attended">
+      <article class="school-card">
+        <img
+          class="school-image"
+          src="uitm-kota-samarahan.jpg"
+          alt="Universiti Teknologi MARA, Kota Samarahan"
+        >
+        <h3>University</h3>
+        <p>Universiti Teknologi MARA, Kota Samarahan</p>
+      </article>
+
+      <article class="school-card">
+        <img
+          class="school-image"
+          src="smk-datuk-patinggi.jpg"
+          alt="Sekolah Menengah Kebangsaan Datuk Patinggi Haji Abdul Gapor"
+        >
+        <h3>Secondary School</h3>
+        <p>Sekolah Menengah Kebangsaan Datuk Patinggi Haji Abdul Gapor</p>
+	<p>SPM Results:3A 5B 1C</p>
+      </article>
+
+      <article class="school-card">
+        <img
+          class="school-image"
+          src="sk-satria-jaya.jpg"
+          alt="Sekolah Kebangsaan Satria Jaya"
+        >
+        <h3>Primary School</h3>
+        <p>Sekolah Kebangsaan Satria Jaya</p>
+	<p>UPSR Reults:2A 3B 1C</p>
+      </article>
+    </section>
+
+    <section class="details-grid">
+      <article class="card">
+        <h3>Favorite Subjects</h3>
+        <ul class="bubble-list">
+          <li>Mathematics</li>
+          <li>Science</li>
+          <li>Accountancy</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Learning Goals</h3>
+        <ul class="bubble-list">
+          <li>Learn new things</li>
+          <li>Gain new skills</li>
+          <li>Build strong friendships</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+
+<!-- clarification -->
+
+
+  <footer>
+    © Muhammad Idzairy Bin Berdy. The website is developed to fulfill the
+    requirement of IMD318. 2026
+  </footer>
+
+  <script>
+    function updateClock() {
+      document.getElementById("clock").textContent =
+        new Date().toLocaleString(undefined, {
+          dateStyle: "full",
+          timeStyle: "medium"
+        });
+    }
+
+
+<!-- time and date/javascript -->
+
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+</body>
+</html>
